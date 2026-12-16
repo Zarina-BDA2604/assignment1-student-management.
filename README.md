@@ -17,11 +17,21 @@ If you have IntelliJ you can skip that, just open the project and run `Main`.
 
 4. Screenshots
 The output is in `docs/screenshots/program-output.png`. You'll see all the students and the course info there, plus the average GPA, who has the most credits, how many honors students there are and the total credits.
-### Program Output
+ Program Output
 
-![Program Output](docs/screenshots/2026-12-16_10-38-17.png)
 
-## 5. Reflection
+![Program Output](2026-12-16_10-38-17.png)
+
+
+![Course Results](2026-12-16_10-38-32.png)
+
+
+
+![Student Information](2026-12-16_10-38-42.png)
+
+
+
+5. Reflection
 
 The bug I'll remember from this is the 0.0 one. `courseAverageGPA()` just kept giving me 0.0 and I reread it I don't know how many times. Turned out I'd made a new `Student` array inside the method by accident, so it was calculating from an empty array while my real one was sitting in the class. Deleted it, worked. I kind of knew what variable scope was before that but now I actually know.
 
