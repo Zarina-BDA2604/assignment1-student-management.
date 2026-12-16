@@ -19,7 +19,11 @@ If you have IntelliJ you can skip that, just open the project and run `Main`.
 The output is in `docs/screenshots/program-output.png`. You'll see all the students and the course info there, plus the average GPA, who has the most credits, how many honors students there are and the total credits.
  Program Output
 
-![Program Output](docs/screenshots/program-output.png)
+![Program Output](2026-12-16_10-38-17.png)
+
+![Student Management](2026-12-16_10-38-32.png)
+
+![Course Information](2026-12-16_10-38-42.png)
 
 
 5. Reflection
